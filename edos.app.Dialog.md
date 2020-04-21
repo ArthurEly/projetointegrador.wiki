@@ -1,8 +1,8 @@
-É um dialogo customizado. Não confunda com o android.app.Dialog, porém os dois são compatíves. Mas este tem mais funções!
+É um dialogo customizado. Não confunda com o [android.app.Dialog](https://developer.android.com/reference/android/app/Dialog), porém os dois são compatíves. Mas este tem mais funções!
 
-## método:
-``Activity a``: a atividade que vai chamar o Dialogo (geralmente ``this``).
-``int layout``: uma variavel de um arquivo XML, Ex: ``R.layout.seu_xml``.
+## Método:
+ * ``Activity a``: a atividade que vai chamar o Dialogo (geralmente ``this``).
+ * ``int layout``: uma variavel de um arquivo XML, Ex: ``R.layout.seu_xml``.
 
 ## Exemplo:
 dialog_texto.xml:
