@@ -12,6 +12,7 @@ Xml:
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:text="Rola Mundo!"/>
+```
 Java:
 ```java
 edos.app.Dialog d = new edos.app.Dialog(this,R.layout.dialog_texto);
